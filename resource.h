@@ -1,0 +1,3 @@
+#define IDC_BTN_PROCESSOS 1
+#define IDC_BTN_JANELAS 2
+#define IDC_BTN_INFO 3
